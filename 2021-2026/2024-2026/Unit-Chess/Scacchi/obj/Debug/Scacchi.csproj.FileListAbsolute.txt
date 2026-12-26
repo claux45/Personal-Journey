@@ -1,0 +1,118 @@
+D:\4 ANNO\Informatica\Form Claudio\Scacchi\Scacchi\bin\Debug\Scacchi.exe.config
+D:\4 ANNO\Informatica\Form Claudio\Scacchi\Scacchi\bin\Debug\Scacchi.exe
+D:\4 ANNO\Informatica\Form Claudio\Scacchi\Scacchi\bin\Debug\Scacchi.pdb
+D:\4 ANNO\Informatica\Form Claudio\Scacchi\Scacchi\obj\Debug\Scacchi.csproj.AssemblyReference.cache
+D:\4 ANNO\Informatica\Form Claudio\Scacchi\Scacchi\obj\Debug\Scacchi.Properties.Resources.resources
+D:\4 ANNO\Informatica\Form Claudio\Scacchi\Scacchi\obj\Debug\Scacchi.csproj.GenerateResource.cache
+D:\4 ANNO\Informatica\Form Claudio\Scacchi\Scacchi\obj\Debug\Scacchi.csproj.CoreCompileInputs.cache
+D:\4 ANNO\Informatica\Form Claudio\Scacchi\Scacchi\obj\Debug\Scacchi.exe
+D:\4 ANNO\Informatica\Form Claudio\Scacchi\Scacchi\obj\Debug\Scacchi.pdb
+D:\4 ANNO\Informatica\Form Claudio\Scacchi\Scacchi\obj\Debug\Scacchi.exe.config
+D:\4 ANNO\Informatica\Form Claudio\Scacchi\Scacchi\obj\Debug\Scacchi.FormScacchi.resources
+D:\4 ANNO\Informatica\Form Claudio\Scacchi\Scacchi\obj\Debug\Scacchi.Form1.resources
+C:\Users\CLTCLL03D28C129A\Desktop\USB Claudio\4 ANNO\Informatica\Form Claudio\Scacchi\Scacchi\bin\Debug\Scacchi.exe.config
+C:\Users\CLTCLL03D28C129A\Desktop\USB Claudio\4 ANNO\Informatica\Form Claudio\Scacchi\Scacchi\bin\Debug\Scacchi.exe
+C:\Users\CLTCLL03D28C129A\Desktop\USB Claudio\4 ANNO\Informatica\Form Claudio\Scacchi\Scacchi\bin\Debug\Scacchi.pdb
+C:\Users\CLTCLL03D28C129A\Desktop\USB Claudio\4 ANNO\Informatica\Form Claudio\Scacchi\Scacchi\obj\Debug\Scacchi.csproj.AssemblyReference.cache
+C:\Users\CLTCLL03D28C129A\Desktop\USB Claudio\4 ANNO\Informatica\Form Claudio\Scacchi\Scacchi\obj\Debug\Scacchi.exe.config
+C:\Users\CLTCLL03D28C129A\Desktop\USB Claudio\4 ANNO\Informatica\Form Claudio\Scacchi\Scacchi\obj\Debug\Scacchi.FormScacchi.resources
+C:\Users\CLTCLL03D28C129A\Desktop\USB Claudio\4 ANNO\Informatica\Form Claudio\Scacchi\Scacchi\obj\Debug\Scacchi.Form1.resources
+C:\Users\CLTCLL03D28C129A\Desktop\USB Claudio\4 ANNO\Informatica\Form Claudio\Scacchi\Scacchi\obj\Debug\Scacchi.Properties.Resources.resources
+C:\Users\CLTCLL03D28C129A\Desktop\USB Claudio\4 ANNO\Informatica\Form Claudio\Scacchi\Scacchi\obj\Debug\Scacchi.csproj.GenerateResource.cache
+C:\Users\CLTCLL03D28C129A\Desktop\USB Claudio\4 ANNO\Informatica\Form Claudio\Scacchi\Scacchi\obj\Debug\Scacchi.csproj.CoreCompileInputs.cache
+C:\Users\CLTCLL03D28C129A\Desktop\USB Claudio\4 ANNO\Informatica\Form Claudio\Scacchi\Scacchi\obj\Debug\Scacchi.exe
+C:\Users\CLTCLL03D28C129A\Desktop\USB Claudio\4 ANNO\Informatica\Form Claudio\Scacchi\Scacchi\obj\Debug\Scacchi.pdb
+C:\Users\CLTCLL03D28C129A\Desktop\USB Claudio\4 ANNO\Informatica\Form Claudio\Scacchi\Scacchi\obj\Debug\Scacchi.FormGameChess.resources
+C:\Users\CLTCLL03D28C129A\Desktop\USB Claudio\4 ANNO\Informatica\Form Claudio\Scacchi\Scacchi\obj\Debug\Scacchi.FormMatch.resources
+C:\Users\CLTCLL03D28C129A\Desktop\USB Claudio\4 ANNO\Informatica\Form Claudio\Scacchi\Scacchi\obj\Debug\Scacchi.PromotionForm.resources
+C:\Users\CLTCLL03D28C129A\Desktop\USB Claudio\4 ANNO\Informatica\Form Claudio\Scacchi\Scacchi\obj\Debug\Scacchi.PieceClasses.FormEnd.resources
+C:\Users\CLTCLL03D28C129A\Desktop\USB Claudio\4 ANNO\Informatica\Form Claudio\Scacchi\Scacchi\obj\Debug\Scacchi.PieceClasses.FinalsForm.resources
+C:\Users\CLTCLL03D28C129A\Desktop\USB Claudio\4 ANNO\Informatica\Form Claudio\Scacchi\Scacchi\obj\Debug\Scacchi.PieceClasses.GameFinalsForm.resources
+C:\Users\CLTCLL03D28C129A\Desktop\USB Claudio\4 ANNO\Informatica\Form Claudio\Scacchi - Copia (2)\Scacchi\bin\Debug\Scacchi.exe.config
+C:\Users\CLTCLL03D28C129A\Desktop\USB Claudio\4 ANNO\Informatica\Form Claudio\Scacchi - Copia (2)\Scacchi\bin\Debug\Scacchi.exe
+C:\Users\CLTCLL03D28C129A\Desktop\USB Claudio\4 ANNO\Informatica\Form Claudio\Scacchi - Copia (2)\Scacchi\bin\Debug\Scacchi.pdb
+C:\Users\CLTCLL03D28C129A\Desktop\USB Claudio\4 ANNO\Informatica\Form Claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.csproj.AssemblyReference.cache
+C:\Users\CLTCLL03D28C129A\Desktop\USB Claudio\4 ANNO\Informatica\Form Claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.exe.config
+C:\Users\CLTCLL03D28C129A\Desktop\USB Claudio\4 ANNO\Informatica\Form Claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.Form1.resources
+C:\Users\CLTCLL03D28C129A\Desktop\USB Claudio\4 ANNO\Informatica\Form Claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.FormGameChess.resources
+C:\Users\CLTCLL03D28C129A\Desktop\USB Claudio\4 ANNO\Informatica\Form Claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.FormMatch.resources
+C:\Users\CLTCLL03D28C129A\Desktop\USB Claudio\4 ANNO\Informatica\Form Claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.PieceClasses.FinalsForm.resources
+C:\Users\CLTCLL03D28C129A\Desktop\USB Claudio\4 ANNO\Informatica\Form Claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.PieceClasses.FormEnd.resources
+C:\Users\CLTCLL03D28C129A\Desktop\USB Claudio\4 ANNO\Informatica\Form Claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.PieceClasses.GameFinalsForm.resources
+C:\Users\CLTCLL03D28C129A\Desktop\USB Claudio\4 ANNO\Informatica\Form Claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.PromotionForm.resources
+C:\Users\CLTCLL03D28C129A\Desktop\USB Claudio\4 ANNO\Informatica\Form Claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.Properties.Resources.resources
+C:\Users\CLTCLL03D28C129A\Desktop\USB Claudio\4 ANNO\Informatica\Form Claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.csproj.GenerateResource.cache
+C:\Users\CLTCLL03D28C129A\Desktop\USB Claudio\4 ANNO\Informatica\Form Claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.csproj.CoreCompileInputs.cache
+C:\Users\CLTCLL03D28C129A\Desktop\USB Claudio\4 ANNO\Informatica\Form Claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.exe
+C:\Users\CLTCLL03D28C129A\Desktop\USB Claudio\4 ANNO\Informatica\Form Claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.pdb
+D:\5 ANNO\Scacchi - Copia (2)\Scacchi\bin\Debug\Scacchi.exe.config
+D:\5 ANNO\Scacchi - Copia (2)\Scacchi\bin\Debug\Scacchi.exe
+D:\5 ANNO\Scacchi - Copia (2)\Scacchi\bin\Debug\Scacchi.pdb
+D:\5 ANNO\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.csproj.AssemblyReference.cache
+D:\5 ANNO\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.exe.config
+D:\5 ANNO\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.Form1.resources
+D:\5 ANNO\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.FormGameChess.resources
+D:\5 ANNO\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.FormMatch.resources
+D:\5 ANNO\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.PieceClasses.FinalsForm.resources
+D:\5 ANNO\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.PieceClasses.FormEnd.resources
+D:\5 ANNO\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.PieceClasses.GameFinalsForm.resources
+D:\5 ANNO\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.PromotionForm.resources
+D:\5 ANNO\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.Properties.Resources.resources
+D:\5 ANNO\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.SelectGameMode.resources
+D:\5 ANNO\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.csproj.GenerateResource.cache
+D:\5 ANNO\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.csproj.CoreCompileInputs.cache
+D:\5 ANNO\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.exe
+D:\5 ANNO\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.pdb
+E:\5 ANNO\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.csproj.AssemblyReference.cache
+E:\5 ANNO\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.Form1.resources
+E:\5 ANNO\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.FormGameChess.resources
+E:\5 ANNO\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.FormMatch.resources
+E:\5 ANNO\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.PieceClasses.FinalsForm.resources
+E:\5 ANNO\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.PieceClasses.FormEnd.resources
+E:\5 ANNO\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.PieceClasses.GameFinalsForm.resources
+E:\5 ANNO\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.PromotionForm.resources
+E:\5 ANNO\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.Properties.Resources.resources
+E:\5 ANNO\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.SelectGameMode.resources
+E:\5 ANNO\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.csproj.GenerateResource.cache
+E:\5 ANNO\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.csproj.CoreCompileInputs.cache
+E:\5 ANNO\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.exe
+E:\5 ANNO\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.pdb
+E:\5 ANNO\Scacchi - Copia (2)\Scacchi\bin\Debug\Scacchi.exe.config
+E:\5 ANNO\Scacchi - Copia (2)\Scacchi\bin\Debug\Scacchi.exe
+E:\5 ANNO\Scacchi - Copia (2)\Scacchi\bin\Debug\Scacchi.pdb
+C:\Users\CLTCLL03D28C129A\Desktop\programmi finali claudio\Scacchi - Copia (2)\Scacchi\bin\Debug\Scacchi.exe.config
+C:\Users\CLTCLL03D28C129A\Desktop\programmi finali claudio\Scacchi - Copia (2)\Scacchi\bin\Debug\Scacchi.exe
+C:\Users\CLTCLL03D28C129A\Desktop\programmi finali claudio\Scacchi - Copia (2)\Scacchi\bin\Debug\Scacchi.pdb
+C:\Users\CLTCLL03D28C129A\Desktop\programmi finali claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.csproj.AssemblyReference.cache
+C:\Users\CLTCLL03D28C129A\Desktop\programmi finali claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.exe.config
+C:\Users\CLTCLL03D28C129A\Desktop\programmi finali claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.Form1.resources
+C:\Users\CLTCLL03D28C129A\Desktop\programmi finali claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.FormGameChess.resources
+C:\Users\CLTCLL03D28C129A\Desktop\programmi finali claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.FormMatch.resources
+C:\Users\CLTCLL03D28C129A\Desktop\programmi finali claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.PieceClasses.FinalsForm.resources
+C:\Users\CLTCLL03D28C129A\Desktop\programmi finali claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.PieceClasses.FormEnd.resources
+C:\Users\CLTCLL03D28C129A\Desktop\programmi finali claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.PieceClasses.GameFinalsForm.resources
+C:\Users\CLTCLL03D28C129A\Desktop\programmi finali claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.PromotionForm.resources
+C:\Users\CLTCLL03D28C129A\Desktop\programmi finali claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.Properties.Resources.resources
+C:\Users\CLTCLL03D28C129A\Desktop\programmi finali claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.SelectGameMode.resources
+C:\Users\CLTCLL03D28C129A\Desktop\programmi finali claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.csproj.GenerateResource.cache
+C:\Users\CLTCLL03D28C129A\Desktop\programmi finali claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.csproj.CoreCompileInputs.cache
+C:\Users\CLTCLL03D28C129A\Desktop\programmi finali claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.exe
+C:\Users\CLTCLL03D28C129A\Desktop\programmi finali claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.pdb
+C:\Users\CLTCLL03D28C129A\Desktop\Claudio\programmi finali claudio\Scacchi - Copia (2)\Scacchi\bin\Debug\Scacchi.exe.config
+C:\Users\CLTCLL03D28C129A\Desktop\Claudio\programmi finali claudio\Scacchi - Copia (2)\Scacchi\bin\Debug\Scacchi.exe
+C:\Users\CLTCLL03D28C129A\Desktop\Claudio\programmi finali claudio\Scacchi - Copia (2)\Scacchi\bin\Debug\Scacchi.pdb
+C:\Users\CLTCLL03D28C129A\Desktop\Claudio\programmi finali claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.csproj.AssemblyReference.cache
+C:\Users\CLTCLL03D28C129A\Desktop\Claudio\programmi finali claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.exe.config
+C:\Users\CLTCLL03D28C129A\Desktop\Claudio\programmi finali claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.Form1.resources
+C:\Users\CLTCLL03D28C129A\Desktop\Claudio\programmi finali claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.FormGameChess.resources
+C:\Users\CLTCLL03D28C129A\Desktop\Claudio\programmi finali claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.FormMatch.resources
+C:\Users\CLTCLL03D28C129A\Desktop\Claudio\programmi finali claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.PieceClasses.FinalsForm.resources
+C:\Users\CLTCLL03D28C129A\Desktop\Claudio\programmi finali claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.PieceClasses.FormEnd.resources
+C:\Users\CLTCLL03D28C129A\Desktop\Claudio\programmi finali claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.PieceClasses.GameFinalsForm.resources
+C:\Users\CLTCLL03D28C129A\Desktop\Claudio\programmi finali claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.PromotionForm.resources
+C:\Users\CLTCLL03D28C129A\Desktop\Claudio\programmi finali claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.Properties.Resources.resources
+C:\Users\CLTCLL03D28C129A\Desktop\Claudio\programmi finali claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.SelectGameMode.resources
+C:\Users\CLTCLL03D28C129A\Desktop\Claudio\programmi finali claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.csproj.GenerateResource.cache
+C:\Users\CLTCLL03D28C129A\Desktop\Claudio\programmi finali claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.csproj.CoreCompileInputs.cache
+C:\Users\CLTCLL03D28C129A\Desktop\Claudio\programmi finali claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.exe
+C:\Users\CLTCLL03D28C129A\Desktop\Claudio\programmi finali claudio\Scacchi - Copia (2)\Scacchi\obj\Debug\Scacchi.pdb

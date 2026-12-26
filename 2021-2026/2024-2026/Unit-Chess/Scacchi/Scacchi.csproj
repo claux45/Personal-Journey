@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{CC0A05CD-5552-4AFA-BB6F-55FE36DD7F90}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Scacchi</RootNamespace>
+    <AssemblyName>Scacchi</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormGameChess.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormGameChess.Designer.cs">
+      <DependentUpon>FormGameChess.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormMatch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormMatch.Designer.cs">
+      <DependentUpon>FormMatch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PieceClasses\Bishop.cs" />
+    <Compile Include="PieceClasses\FinalsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PieceClasses\FinalsForm.Designer.cs">
+      <DependentUpon>FinalsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PieceClasses\FormLose.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PieceClasses\FormLose.Designer.cs">
+      <DependentUpon>FormLose.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PieceClasses\GameFinalsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PieceClasses\GameFinalsForm.Designer.cs">
+      <DependentUpon>GameFinalsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PieceClasses\GameState.cs" />
+    <Compile Include="PieceClasses\King.cs" />
+    <Compile Include="PieceClasses\Knight.cs" />
+    <Compile Include="PieceClasses\Pawn.cs" />
+    <Compile Include="PieceClasses\Piece.cs" />
+    <Compile Include="PieceClasses\Queen.cs" />
+    <Compile Include="PieceClasses\Rook.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="PromotionForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PromotionForm.Designer.cs">
+      <DependentUpon>PromotionForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SelectGameMode.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SelectGameMode.Designer.cs">
+      <DependentUpon>SelectGameMode.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormGameChess.resx">
+      <DependentUpon>FormGameChess.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormMatch.resx">
+      <DependentUpon>FormMatch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PieceClasses\FinalsForm.resx">
+      <DependentUpon>FinalsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PieceClasses\FormLose.resx">
+      <DependentUpon>FormLose.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PieceClasses\GameFinalsForm.resx">
+      <DependentUpon>GameFinalsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PromotionForm.resx">
+      <DependentUpon>PromotionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SelectGameMode.resx">
+      <DependentUpon>SelectGameMode.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\chess_home.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\match.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\finals.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bandiera.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\vecteezy_ai-generated-blank-white-flag-waving-isolated-on-transparent_41923957.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bandiera biacnaa.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="pieces\QueenW.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="pieces\RookW.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="pieces\BishopW.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="pieces\KnightW.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="pieces\icon.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Robot a scacchi su scacchiera.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Partita a scacchi stilizzata.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
